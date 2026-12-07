@@ -24,7 +24,7 @@ def build_transfer_learning_model():
     ])
     
     return model
-
+final edit
 if __name__ == "__main__":
     print("Building Transfer Learning Model for Dental OPG...")
     model = build_transfer_learning_model()
